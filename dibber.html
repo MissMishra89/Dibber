@@ -3,55 +3,469 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>dibber</title>
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-     #maindiv{
-      margin-top: 100px;
-     }
-      nav {
-        height: 100px;
-        width: 100%;
-        color: white;
-        border: 2px solid black;
-        padding: 10px 30px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        color: rgba(9, 78, 9, 0.573);
-        font-weight: bolder;
-        font-size: 20px;
-       position:fixed;
-       z-index: 1000;
-       top: 0;
-      }
-      #div2{
-        border: 2px solid black;
-        height: 500px;
-        width: 100%;
-        display: flex;
-        background-color: rgb(243, 243, 243);
-        z-index: 10;
-        margin-top: 100px;
-   
-      }
-    </style>
+    <title>Dibber</title>
   </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: green;
+      padding: 40px 100px;
+      gap: 30px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100px;
+      width: 100%;
+      z-index: 1000;
+      overflow: hidden;
+      background-color: white;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      letter-spacing: 0em;
+    }
+    nav > h3 > a {
+      color: inherit;
+      text-decoration-line: none;
+    }
+    #div2 {
+      height: 550px;
+      width: 100%;
+      background-color: rgb(239, 239, 239);
+      display: flex;
+      margin-top: 100px;
+      padding: 50px;
+      z-index: 20px;
+    }
+    #div2 > div > p {
+      font-size: 45px;
+
+      font-weight: bolder;
+      color: #094f0c;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      letter-spacing: 0em;
+    }
+    #div2-1 {
+      margin: 100px;
+    }
+    #div2 > div > button {
+      height: 50px;
+      width: 120px;
+      border-radius: 10px;
+      background-color: #094f0c;
+      border: none;
+      color: white;
+      margin-top: 20px;
+    }
+    #div3 {
+      height: 700px;
+      width: 100%;
+      background-color: #f0f4f0;
+      display: flex;
+      padding: 50px;
+      align-items: center;
+      justify-content: center;
+    }
+    #div3-1 {
+      margin: 20px;
+      height: 630px;
+      width: 550px;
+      color: #094f0c;
+      padding: 20px;
+    }
+    #div3-1 > h1 {
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      letter-spacing: 0em;
+    }
+    #div3-1 > p {
+      margin-top: 10px;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      letter-spacing: 0em;
+      font-size: 18px;
+    }
+    #div3-2 {
+      margin: 20px;
+      height: 400px;
+      width: 400px;
+    }
+    #flower {
+      margin-top: -30px;
+      margin-left: 320px;
+      height: 120px;
+      width: 120px;
+      position: absolute;
+    }
+    /* #star {
+      margin-bottom: 0;
+      position: absolute;
+    } */
+    #div4 {
+      height: 450px;
+      width: 100%;
+      background-color: rgb(243, 239, 234);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 50px;
+      color: #094f0c;
+    }
+    #div4 > div > h1 {
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      letter-spacing: 0em;
+
+      margin-top: 10px;
+    }
+    #div4 > div {
+      width: 500px;
+    }
+    #div4 > div > p {
+      margin-top: 10px;
+      font-size: 18px;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    }
+    #div5 {
+      height: 450px;
+      width: 100%;
+      background-color: #094f0c;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 50px;
+    }
+    #div5 > div {
+      height: 400px;
+      width: 500px;
+      padding: 150px 50px;
+      color: #c2f291;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    }
+    #div5 > div > h1 {
+      font-size: 45px;
+    }
+    #div5 > div > p {
+      font-size: 18px;
+    }
+    #div5 > div > button {
+      height: 50px;
+      width: 150px;
+      background-color: #c2f291;
+      color: #094f0c;
+      border-radius: 10px;
+      border: none;
+      margin-top: 30px;
+      font-size: 18px;
+    }
+    #div6 {
+      height: 480px;
+      width: 100%;
+      background-color: rgb(243, 239, 234);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #094f0c;
+      padding: 30px;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    }
+    #div6 > div {
+      height: 430px;
+      width: 500px;
+      padding: 60px 10px;
+    }
+    #div6 > div > h1 {
+      font-size: 35px;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      margin: 10px;
+    }
+    #div6 > div > p {
+      font-size: 18px;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      margin: 10px;
+    }
+    #div6 > div > button {
+      height: 50px;
+      width: 130px;
+      font-size: 17px;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      margin: 10px;
+      background-color: #094f0c;
+      color: #c2f291;
+      border: none;
+      border-radius: 10px;
+    }
+    #div7 {
+      height: 500px;
+      width: 100%;
+      background-color: #cfe0cf;
+      padding: 50px 100px;
+    }
+    #div7 > div {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family:
+        "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+      color: #094f0c;
+      /* margin: 50px 100px; */
+    }
+    #div7 > div > h1 {
+      font-size: 40px;
+    }
+    #div7 > div > div > p {
+      font-size: 18px;
+      font-weight: bold;
+      margin-right: 120px;
+    }
+    #div7 > div > div > button {
+      height: 50px;
+      width: 450px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      border: none;
+      font-size: 18px;
+      text-align: center;
+      color: #094f0c;
+    }
+    #div7 > div > div > button:hover {
+      background-color: #c2f291;
+    }
+    #div8 {
+      margin-top: 15px;
+      height: 500px;
+      width: 100%;
+      background-color: #094f0c;
+      color: #c2f291;
+      display: flex;
+    }
+    #div8 > div {
+      margin: 60px;
+    }
+    #div8 > div > h1 {
+      font-size: 30px;
+      font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+
+      margin: 10px;
+    }
+    #div8 > div > p {
+      font-size: 20px;
+      font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+
+      margin: 10px;
+    }
+    #div8 > div > p > a {
+      font-size: 16px;
+      font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+
+      margin: 10px;
+      color: inherit;
+    }
+  </style>
   <body>
-    <div id="maindiv"><nav>
-        <img src="Dibber_Logo_green.avif" style="height: 100px; width: 120px" />
-        <h4>Home</h4>
-        <h4>About Us</h2>
-        <h4>Dibber Child Devlopment</h4>
-        <h4>Our Location</h4>
-        <h4>Dibber Sustainabilty</h4>
-        <h4>Contact us</h4>
-      </nav>
-      <div id="div2"></div>
+    <nav>
+      <img src="Dibber_Logo_green.avif" height="40px" width="100px" />
+      <h3>
+        <a href="https://www.dibber.com/">Home</a>
+      </h3>
+      <h3><a href="https://www.dibber.com/about-us">About us</a></h3>
+      <h3>
+        <a href="https://www.dibber.com/dibber-child-development"
+          >DibberChildDevlopment</a
+        >
+      </h3>
+      <h3><a href="https://www.dibber.com/our-locations">Our Locations</a></h3>
+      <h3>
+        <a href="https://www.dibber.com/dibber-sustainability"
+          >DibberSustainability</a
+        >
+      </h3>
+      <h3>
+        <a href="https://www.dibber.com/dibber-sustainability">Contact us</a>
+      </h3>
+    </nav>
+    <div id="div2">
+      <div id="div2-1">
+        <p><b>We Develop Lifelong</b></p>
+        <p><b>Learners with a Heart for</b></p>
+        <p><b>the World</b></p>
+        <button>Learn more</button>
+      </div>
+      <div>
+        <img
+          src="MicrosoftTeams-image (201).avif"
+          height="450px"
+          width="450px"
+        />
+      </div>
+    </div>
+    <div id="div3">
+      <div id="div3-1">
+        <h1><b> The Early Years Have Never Been</b></h1>
+        <h1><b> More Important</b></h1>
+        <p>
+          The first years of a child’s life set the stage for all future growth.
+          It is becoming more evident that children’s first experiences and
+          relationships deeply impact their long-term development, ability to
+          learn and approach to facing challenges.
+        </p>
+        <p>
+          Children spend a huge portion of their time in Early Childhood
+          Development (ECD) centers and that is why ECDs are essential in
+          helping children to become the best versions of themselves. ECDs must
+          ensure that all children have a childhood filled with joy, friendship
+          and play as well as providing the foundation for their learning and
+          future success.
+        </p>
+        <p>
+          Children need to be in an atmosphere that stimulates their development
+          and nurtures their ability to form relationships. An environment that
+          encourages interaction, exploration, and experimentation is a major
+          component in this developmental process and provides an ideal place
+          for growth in the physical, social, emotional, and cognitive domains.
+          Supported by the meaningful relationships that form in our ECD
+          centers, children realize our educators can be depended on to guide
+          them as they learn new skills, build competencies and experience
+          mastery.
+        </p>
+        <p>
+          As you see, Dibber ECD centers play an important role in ensuring that
+          children activate these skills early on and establish a foundation for
+          lifelong learning and development.
+        </p>
+      </div>
+      <div id="div3-2">
+        <img src="Dibber_Clover Soft Green _4x.avif" id="flower" />
+        <img src="MicrosoftTeams-image (5).avif" />
+        <!-- <img src="Dibber_Star Middle Green_4x.avif" id="star" /> -->
+      </div>
+    </div>
+    <div id="div4">
+      <div id="div4-1">
+        <img src="MicrosoftTeams-image (4).avif" height="350px" width="350px" />
+      </div>
+      <div id="div4-2">
+        <h1>At Dibber, We Are Driven by Heart</h1>
+        <p>
+          Dibber provides Early Childhood Development services with the aim of
+          making every child feel valuable and becoming the best versions of
+          themselves.
+        </p>
+        <p>
+          <b
+            >Dibber manages over 600 Early Childhood Education Centers in 10
+            countries. That is over 40,000 children who each and every day
+            experience that they are valuable.</b
+          >
+        </p>
+        <p>
+          We are driven by heart, and you will experience this in every Dibber
+          facility. Our heart culture unifies us in our belief that everyone is
+          valuable and deserves to have the opportunity to recognize their
+          intrinsic value and thrive.
+        </p>
+      </div>
+    </div>
+    <div id="div5">
+      <div>
+        <h1><b> We Are Growing</b></h1>
+      </div>
+      <div>
+        <p>
+          <b
+            >Dibber is looking for more Early Childhood Development Centers to
+            join our Dibber Family! Get in touch with us if you are interested
+            to learn more!</b
+          >
+        </p>
+        <button>Contact us</button>
+      </div>
+    </div>
+    <div id="div6">
+      <div>
+        <h1>Our Locations</h1>
+        <p>
+          Across Europe, Middle East, Asia and Africa, Dibber develops and
+          manages high quality early childhood education centers. We empower
+          children to be the best version of themselves and master life. Dibber
+          is preparing them for today and the days to come.
+        </p>
+        <button>Loactions</button>
+      </div>
+      <div>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.8392404189!2d77.06889935!3d28.5272803!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd35b5b5b5b5%3A0x123456789abcdef!2sNew%20Delhi!5e0!3m2!1sen!2sin!4v1610000000000!5m2!1sen!2sin"
+          width="500"
+          height="350"
+          style="border: 0; border-radius: 20px"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        >
+        </iframe>
+      </div>
+    </div>
+    <div id="div7">
+      <div>
+        <h1>Enrol at Dibber</h1>
+        <div>
+          <p>Are you interested in Dibber for your child?</p>
+          <p>Please visit our countries to apply</p>
+        </div>
+      </div>
+      <div>
+        <div>
+          <button>NORWAY</button><br />
+          <button>SWEDEN</button><br />
+          <button>UAE</button><br />
+          <button>SOUTH AFRICA</button><br />
+          <button>INDIA</button><br />
+        </div>
+        <div style="margin-bottom: 60px">
+          <button>LATVIA</button><br />
+          <button>GERMANY</button><br />
+          <button>FINLAND</button><br />
+          <button>POLAND</button><br />
+        </div>
+      </div>
+    </div>
+    <div id="div8">
+      <div>
+        <h1>We Combine Nordic</h1>
+        <h1>Pedagogy with</h1>
+        <h1>World- Class Curriculum</h1>
+      </div>
+      <div>
+        <p>Dibber</p>
+        <p><a href="#">About us</a></p>
+        <p><a href="#">Dibber Child Development</a></p>
+        <p><a href="#">Our Locations</a></p>
+        <p><a href="#">Dibber People & Culture</a></p>
+        <p><a href="#">Contact us</a></p>
+      </div>
+      <div>
+        <p>Legal and Sustainability</p>
+        <p><a href="#">Dibber app terms and conditions</a></p>
+        <p><a href="#">Dibber app terms and conditions</a></p>
+        <p><a href="#">Dibber app terms and conditions</a></p>
+        <p><a href="#">Dibber app terms and conditions</a></p>
+        <p><a href="#">Dibber app terms and conditions</a></p>
+        <p><a href="#">Dibber app terms and conditions</a></p>
+        <p><a href="#">Dibber app terms and conditions</a></p>
+      </div>
     </div>
   </body>
 </html>
